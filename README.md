@@ -15,9 +15,9 @@
 I turn raw, multi-source data into reliable ETL pipelines, clean star-schema models, and executive-ready **Power BI** dashboards that drive clear business decisions.
 
 - **Education:** Business Information Systems (BIS) at Capital University (`GPA 3.76 / 4.00`, graduating 2027)
-- **Data Engineering:** Former Data Engineer Intern at **Fenetwork** — built Medallion-architecture (Bronze/Silver/Gold) ELT pipelines using **Python, PySpark, Azure Databricks & Delta Lake**
+- **Data Engineering:** Former Data Engineer Intern at **Fenetwork** — built Medallion-architecture (Bronze/Silver/Gold) ELT pipelines using **Python & Azure Databricks**
 - **Business Intelligence:** Completed the **Microsoft Power BI Specialist** track at **DEPI** — Star/Galaxy Schemas, Power Query (M), DAX, Row-Level Security (RLS) & executive storytelling
-- **Backend & Teaching:** Former **.NET Web Developer Trainee (DEPI)** & **Backend Instructor (C2C BIS Helwan)** — SQL Server, T-SQL, C#, ASP.NET
+- **Backend & Teaching:** Former **.NET Web Developer Trainee (DEPI)** & **Backend Instructor (C2C BIS Helwan)** — SQL Server, C#, ASP.NET
 - **Certification in Progress:** Microsoft Certified: Power BI Data Analyst Associate (**PL-300**)
 
 ---
@@ -54,6 +54,7 @@ I turn raw, multi-source data into reliable ETL pipelines, clean star-schema mod
 ### Core Tech Stack
 
 **Business Intelligence & Analytics**
+
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 ![DAX](https://img.shields.io/badge/DAX-0F172A?style=flat-square&logoColor=white)
 ![Power Query](https://img.shields.io/badge/Power_Query_(M)-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
@@ -62,15 +63,15 @@ I turn raw, multi-source data into reliable ETL pipelines, clean star-schema mod
 ![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
 
 **Data Engineering & Databases**
-![SQL Server](https://img.shields.io/badge/SQL_Server_%26_T--SQL-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
 ![Azure Databricks](https://img.shields.io/badge/Azure_Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
-![Delta Lake](https://img.shields.io/badge/Delta_Lake-00ADD8?style=flat-square)
 ![Pandas](https://img.shields.io/badge/Pandas_%26_NumPy-150458?style=flat-square&logo=pandas&logoColor=white)
 
 **Backend & Developer Tools**
+
 ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
 ![.NET](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![Git](https://img.shields.io/badge/Git_%26_GitHub-181717?style=flat-square&logo=github&logoColor=white)
